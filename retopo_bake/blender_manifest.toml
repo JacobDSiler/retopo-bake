@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "retopo_bake"
+version = "0.1.0"
+name = "Retopo & Bake"
+tagline = "High-poly to game-ready: retopo, UV, bake, material, export"
+maintainer = "Siler Technology <support@silertechnology.com>"
+type = "add-on"
+website = "https://jacobsiler.com"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Mesh", "Object", "UV", "Import-Export"]
+
+[permissions]
+files = "Write baked texture maps and exported files next to the project"
